@@ -1,0 +1,37 @@
+<resources>
+
+    <string name="app_name">ContactActions</string>
+
+    <string name="label_name">Name:</string>
+
+    <string name="label_phone">Phone:</string>
+
+    <string name="label_email">Email:</string>
+
+    <string name="label_work">Work status</string>
+
+    <string name="opt_employed">Employed</string>
+
+    <string name="opt_unemployed">Unemployed</string>
+
+    <string name="opt_student">Student</string>
+
+    <string name="label_terms">Do you agree to the terms and conditions?</string>
+
+    <string name="btn_save">SAVE</string>
+
+    <string name="btn_dial">DIAL</string>
+
+    <string name="btn_open">OPEN</string>
+
+    <string name="toast_saved">Data saved!</string>
+
+    <string name="dialog_error_title">Error</string>
+
+    <string name="dialog_back">Back</string>
+    <string name="name_hint">Enter your name...</string>
+    <string name="phone_hint">Phone Number...</string>
+    <string name="website_url_hint">e.g google.com</string>
+    <string name="web_url">URL</string>
+
+</resources>

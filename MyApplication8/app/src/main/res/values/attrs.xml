@@ -1,0 +1,5 @@
+<resources>
+
+    <attr name="customColorValue" format="color" />
+
+</resources>

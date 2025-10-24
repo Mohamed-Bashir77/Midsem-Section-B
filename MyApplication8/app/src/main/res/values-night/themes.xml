@@ -1,0 +1,45 @@
+<resources>
+
+    <style name="Theme.Revision" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- default fallback -->
+
+        <item name="customColorValue">@color/white</item>
+
+    </style>
+
+
+    <!-- Derived theme: change default text color and size -->
+
+    <style name="Theme.Revision2" parent="Theme.Revision">
+
+        <item name="android:textColor">@color/green</item>
+
+        <item name="android:textSize">18sp</item>
+
+        <item name="customColorValue">@color/white</item>
+
+    </style>
+
+
+    <!-- Red, rounded button with white text -->
+
+    <style name="Theme.Revision.Button" parent="Widget.MaterialComponents.Button.OutlinedButton">
+
+        <item name="backgroundTint">@color/red</item>
+
+        <item name="android:textColor">@color/white</item>
+
+        <item name="cornerRadius">10dp</item>
+
+        <item name="android:textAllCaps">true</item>
+
+    </style>
+
+</resources>
